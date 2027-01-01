@@ -74,9 +74,9 @@
   </Target>
 
   <!-- `dotnet build -c Release` also packs the mod for Thunderstore into bin/thunderstore/.
-       The version comes from PluginVersion in SummonCommanderPlugin.cs. -->
+       The version comes from PluginVersion in src/SummonCommanderPlugin.cs. -->
   <PropertyGroup>
-    <PluginVersion>$([System.Text.RegularExpressions.Regex]::Replace($([System.IO.File]::ReadAllText('$(MSBuildProjectDirectory)/SummonCommanderPlugin.cs')), '(?s).*PluginVersion = "([^"]+)".*', '$1'))</PluginVersion>
+    <PluginVersion>$([System.Text.RegularExpressions.Regex]::Replace($([System.IO.File]::ReadAllText('$(MSBuildProjectDirectory)/src/SummonCommanderPlugin.cs')), '(?s).*PluginVersion = "([^"]+)".*', '$1'))</PluginVersion>
     <ThunderstoreStagingDir>$(BaseIntermediateOutputPath)thunderstore/</ThunderstoreStagingDir>
     <ThunderstorePackage>$(MSBuildProjectDirectory)/bin/thunderstore/SummonCommander-$(PluginVersion).zip</ThunderstorePackage>
   </PropertyGroup>

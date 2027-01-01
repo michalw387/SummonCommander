@@ -1,19 +1,38 @@
 # Summon Commander
 
-A Valheim mod (BepInEx 5) for tracking and commanding your summons: skeletons from the **Dead Raiser**
-and spirit animals (wolf, boar, moose, bear) from the **Spirit Caller**. It is the successor of
-Skeleton Commander: everything that mod does for skeletons now works for spirits too, and summons no
-longer box you in.
+**Stop getting boxed in by your own summons.** Walk through your spirits, command the whole pack with
+hotkeys and always know who is alive, hurt or left behind. Works with **Dead Raiser** skeletons and
+**Spirit Caller** spirits (wolf, boar, moose, bear).
 
-**Client-side:** only the players who want to use the mod need to install it. It is not required on
-dedicated servers or by other players.
+![Without the mod your pack blocks you, with it you walk right through](https://raw.githubusercontent.com/michalw387/SummonCommander/main/docs/images/walk-through.webp)
+
+- **Walk through your spirits** - no more moose blocking the doorway.
+- **Follow, stay, dismiss** - one hotkey for the whole pack, or aim at a single summon.
+- **Pick your spirit** - wolf, boar, moose or bear instead of a random one.
+- **See your pack** - HP bars on the HUD and above summons, pins on the map.
+- **Arm your skeletons** - choose which weapons your skeleton team carries.
+
+**Client-side:** only you need to install it, also when you play on a server. Almost everything can be
+changed or turned off in the config.
 
 > Summon Commander replaces Skeleton Commander, which you can uninstall
 > (`BepInEx/plugins/SkeletonCommander/`). If both are installed, Summon Commander takes over: Skeleton
 > Commander 1.10.0 and later does not load, and older versions are turned off at startup. Your Skeleton
 > Commander settings are copied on the first launch.
 
-## Features
+### Command the whole pack
+
+![Summons stay with Left Alt + G and follow again with Left Alt + F](https://raw.githubusercontent.com/michalw387/SummonCommander/main/docs/images/commands.webp)
+
+### Room to move
+
+![Following summons step aside instead of crowding you](https://raw.githubusercontent.com/michalw387/SummonCommander/main/docs/images/follow.webp)
+
+### Your whole pack at a glance
+
+![HUD with a panel for skeletons, wolves, boars, moose and bears](https://raw.githubusercontent.com/michalw387/SummonCommander/main/docs/images/hud.png)
+
+## Features in detail
 
 - **No more getting stuck in your summons** – you walk through Spirit Caller spirits instead of being
   blocked by them (`Movement.PassThroughSpirits`, on by default; also for skeletons with

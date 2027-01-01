@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2
+
+### Changed
+- Clearer mod description and a shorter introduction in the README, now with images.
+
 ## 1.0.1
 
 ### Added
